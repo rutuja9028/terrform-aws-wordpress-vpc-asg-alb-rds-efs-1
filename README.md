@@ -72,8 +72,8 @@ Upon instance launch, the following automated steps occur:
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/Aditya07Patil07/Terraform-AWS-WordPress-ASG-ALB-RDS-EFS
-cd Terraform-AWS-WordPress-ASG-ALB-RDS-EFS
+git clone https://github.com/rutuja9028/terrform-aws-wordpress-vpc-asg-alb-rds-efs-1
+cd terrform-aws-wordpress-vpc-asg-alb-rds-efs-1
 ```
 
 ### 2. Initialize Terraform
